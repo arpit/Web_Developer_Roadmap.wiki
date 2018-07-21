@@ -17,5 +17,8 @@ Quiz
 🎉 Congratulations! You can now code static html pages with best practices
 ---
 
+Next:
+[JavaScript Level 1](JS-Level-1)
+
 
 
