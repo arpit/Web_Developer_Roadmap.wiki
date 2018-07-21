@@ -4,11 +4,17 @@ Skill: Be able to create Ruby scripts that you can execute on your computer
   * String, 
   * Integer, FixedNum, BigNum, 
   * Booleans
-  * Array
-  * Hash
   * Symbols
 
-* Classes and OOP 
+* **Collections**
+  * Array
+    * Map, Select, Reduce
+  * Hash
+
+* **Classes and OOP**
+  * Check the class of an object with `is_a?` and `.class`
+ 
+   
 * Modules:
   * Loading modules using require and include
 
@@ -17,6 +23,24 @@ Quiz
 
 * Whats the difference between Arrays and Hashes? When would you use either?
 * What is the difference between require and include? 
+* I have 2 classes: 
+
+   class Animal
+   end
+
+and 
+
+   class Cat < Animal
+   end
+
+What will the following print?
+
+c = Cat.new
+c.is_a? Animal
+c.is_a? Cat
+c.class 
+
+ 
 ```
 
 ## Challenges
@@ -25,7 +49,9 @@ Quiz
 How do I find the total number of negative items in it ?
 
 
-Next:
+
+
+## Next:
 
 * [Data Structures and clean code](): Unless you have already done that
 * [Ruby 2.0](Ruby-Level-2)
