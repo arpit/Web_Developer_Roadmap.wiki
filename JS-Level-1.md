@@ -6,6 +6,7 @@
   * functions
 * DOM manipulation
 * JavaScript events
+* Forms and validation
 * JQuery
 * AJAX
   * JSON, XML
