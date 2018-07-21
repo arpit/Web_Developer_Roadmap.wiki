@@ -11,6 +11,16 @@ Skill: Be able to create Ruby scripts that you can execute on your computer
 * Classes and OOP 
 * Modules
 
+```
+Quiz
+```
+
+Next:
+
+* [Data Structures and clean code](): Unless you have already done that
+* [Ruby 2.0]()
+
+
 
 
 
