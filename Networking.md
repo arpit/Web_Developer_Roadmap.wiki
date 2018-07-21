@@ -8,5 +8,6 @@ Quiz
 * What does the Content-Type header do? What are some common values
 * Can a web developer create custom headers?
 * What is the difference between GET and POST requests
+* What is CORS?
 
 ```
