@@ -10,8 +10,11 @@ Skill: Be able to create Ruby scripts that you can execute on your computer
   * Array
     * Map, Select, Reduce
   * Hash
+  * Iterating over Arrays and Hashs (each, each_with_index)
 
 * **Classes and OOP**
+  * Access modifiers: public, private, protected
+  * Getters, Setters, instance vars, class vars, constants
   * Check the class of an object with `is_a?` and `.class`
  
    
