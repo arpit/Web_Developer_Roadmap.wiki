@@ -12,6 +12,10 @@ Skill: Be able to create Ruby scripts that you can execute on your computer
   * Hash
   * Iterating over Arrays and Hashs (each, each_with_index)
 
+* **Control Flow**
+  * if, else, unless 
+
+
 * **Classes and OOP**
   * Access modifiers: public, private, protected
   * Getters, Setters, instance vars, class vars, constants
@@ -26,6 +30,9 @@ Quiz
 
 * Whats the difference between Arrays and Hashes? When would you use either?
 * What is the difference between require and include? 
+* Convert "5" to an integer
+* What does this error mean?
+   > (Find standard errors in Ruby)
 * I have 2 classes: 
 
    class Animal
