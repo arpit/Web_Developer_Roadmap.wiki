@@ -1,8 +1,10 @@
 ## Skill: Write more concise Ruby
 
-* Try / Catch
-* Procs
+* begin and rescue
+* Blocks, Procs and Lambdas
+  * Yield
 * Threads
+* Mixins
 
 ```
 Quiz
