@@ -1,4 +1,4 @@
-## Skill: Learn to create simple HTML pages
+## Skill: Learn to create simple static HTML pages
 
 * **Basic HTML**
   * Common HTML tags:
@@ -11,7 +11,7 @@
   * float
   
 ``` Quiz
-* What is semantic mark
+* What is semantic markup
 * What is a block level element vs. an inline element
 * What CSS property controls an element's block or inline behavior? What are the valid values for that property?
 * What does float do?
