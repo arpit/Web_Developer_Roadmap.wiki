@@ -1,10 +1,14 @@
 ## Skill: Learn to create simple HTML pages
 
-* Basic HTML
+* **Basic HTML**
   * Common HTML tags:
-    * h1-h6, div, lists, spans, a-tags
-* Basic CSS
-  *  
+    * h1-h6, div, lists, spans, a, dl
+
+* **Basic CSS**
+  * formatting: text sizes and fonts, text-transform, 
+  * [position](https://developer.mozilla.org/en-US/docs/Web/CSS/position): static, absolute, relative, fixed
+  * display: inline, block, etc
+  * float
   
 ``` Quiz
 * What is semantic mark
@@ -20,5 +24,7 @@
 ### 🎉Congratulations, you can now create a basic HTML page circa 1990s
 ---
 
+Next: 
+* [Modern HTML and CSS]
 
 
