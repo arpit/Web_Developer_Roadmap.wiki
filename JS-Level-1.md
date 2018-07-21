@@ -12,7 +12,10 @@
   * JSON, XML
 
 ```
-Quiz
+Quiz:
+
+* How do you include JavaScript in a webpage
+
 
 ```
 
