@@ -18,7 +18,7 @@ Quiz
 Next:
 
 * [Data Structures and clean code](): Unless you have already done that
-* [Ruby 2.0]()
+* [Ruby 2.0](Ruby-Level-2)
 
 
 
